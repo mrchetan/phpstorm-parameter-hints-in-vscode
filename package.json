@@ -256,27 +256,27 @@
     "webpack-dev": "webpack --mode development --watch"
   },
   "devDependencies": {
-    "@types/node": "^25.6.0",
+    "@types/node": "^26.6.12",
     "@types/vscode": "^1.107.0",
-    "chai": "^6.2.2",
+    "@vscode/test-electron": "^4.0.0",
+    "chai": "^6.3.0",
     "cross-env": "^10.1.0",
-    "eslint": "^10.2.0",
-    "eslint-plugin-chai-friendly": "^1.2.0",
-    "glob": "^13.0.6",
-    "mocha": "^11.7.5",
+    "eslint": "^10.17.0",
+    "eslint-plugin-chai-friendly": "^1.2.1",
+    "glob": "^15.0.15",
+    "mocha": "^12.0.3",
     "nyc": "^18.0.0",
-    "sinon": "^21.1.2",
-    "vscode-test": "^1.6.1",
-    "webpack": "^5.106.1",
-    "webpack-cli": "^7.0.2"
+    "sinon": "^22.1.0",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0"
   },
   "dependencies": {
-    "fast-copy": "^4.0.3",
+    "fast-copy": "^4.3.6",
     "js-coroutines": "^2.4.36",
     "lodash.debounce": "^4.0.8",
     "lzutf8": "^0.6.3",
     "node-cache": "^5.1.2",
-    "php-parser": "^3.5.1"
+    "php-parser": "^3.7.0"
   },
   "extensionDependencies": [
     "bmewburn.vscode-intelephense-client"

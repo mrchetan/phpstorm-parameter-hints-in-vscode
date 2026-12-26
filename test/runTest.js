@@ -4,7 +4,7 @@ const {
   runTests,
   resolveCliPathFromVSCodeExecutablePath,
   downloadAndUnzipVSCode
-} = require('vscode-test');
+} = require('@vscode/test-electron');
 
 async function main() {
   try {
